@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nik ARASH| Personal Resume</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Nunito&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+    font-family:'Nunito',sans-serif;
+    background:#eef4ff;   
+    color:#1f2933;
+}
+
+
+
+nav{
+    position:fixed;
+    top:0;left:0;
+    width:100%;
+    background:#ffffff;
+    padding:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    z-index:999;
+}
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    list-style:none;
+}
+nav a{
+    font-weight:600;
+    color:#1e3a8a;
+    text-decoration:none;
+}
+nav a:hover{
+    text-decoration:underline;
+}
+
+#hobby .grid{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hobby .grid div{
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#hobby img{
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+
+.homepage-bg{
+    min-height: 100vh;
+    background: url("images/download.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.homepage-bg{
+    position: relative;
+}
+
+.homepage-bg::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.65); 
+}
+
+.homepage-bg > *{
+    position: relative;
+    z-index: 1;
+}
+
+
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 14px;                
+    justify-content: center;  
+}
+
+.gallery-grid img{
+    width: 240px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.gallery-grid img.single{
+    grid-column: 1 / -1;      
+    justify-self: center;    
+}
+
+
+section{
+    padding:90px 20px;
+}
+.container{
+    max-width:1100px;
+    margin:auto;
+    text-align:center;
+}
+h1,h2{
+    font-family:'Poppins',sans-serif;
+    color:#1e3a8a;
+}
+h2{margin-bottom:20px}
+
+.home img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+.home p{
+    max-width:600px;
+    margin:10px auto;
+    color:#374151;
+}
+
+.grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:14px;
+    width:200px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.06);
+}
+
+.gallery img,
+.hobby img{
+    width:220px;
+    height:280px;
+    object-fit:cover;
+    border-radius:14px;
+}
+
+.contact p{
+    margin:8px 0;
+    color:#374151;
+}
+
+footer{
+    background:#e5e7eb;
+    padding:20px;
+    text-align:center;
+    font-size:.9rem;
+    color:#1f2933;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#biodata">Biodata</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#hobby">Hobby</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home container homepage-bg">
+<img src="images/PROFILE.jpeg">
+<h1>HI, I'm NIK ARASH</h1>
+<p>
+My name is NIK MUHAMMAD 'ARASH BIN NIK RIDZUAN. I am from Selangor. And for other information you can find out in this website.
+</p>
+</section>
+
+<!-- BIODATA -->
+<section id="biodata" class="container">
+<h2>Biodata</h2>
+<div class="grid">
+<div class="card"><strong>Name</strong><br>NIK MUHAMMAD 'ARASH BIN NIK RIDZUAN</div>
+<div class="card"><strong>Age</strong><br>22 YEARS OLD</div>
+<div class="card"><strong>Course</strong><br>INFORMATION MANAGEMENT</div>
+<div class="card"><strong>Institution</strong><br>UiTM CAMPUS REMBAU</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card">CANVA</div>
+<div class="card">CAPCUT</div>
+<div class="card">EXCEL</div>
+<div class="card">EDITING</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="container gallery">
+<h2>Gallery</h2>
+
+<div class="gallery-grid">
+    <img src="images/galeri1.jpeg">
+    <img src="images/galeri2.jpeg">
+
+    <img src="images/galeri3.jpeg">
+    <img src="images/galeri4.jpeg">
+
+    <img src="images/galeri6.jpeg">
+    <img src="images/galeri8.jpeg">
+
+    <img src="images/random.jpeg" class="single">
+</div>
+</section>
+
+
+
+<!-- HOBBY -->
+<section id="hobby" class="container hobby">
+    <h2>Hobby</h2>
+    <div class="grid">
+        <div>
+            <img src="images/kereeta.jpeg">
+            <p>CAR</p>
+        </div>
+
+        <div>
+            <img src="images/lorky.jpg">
+            <p>CATS</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="container contact">
+<h2>Contact</h2>
+<p>📞 Phone: 011-39224102</p>
+<p>✉️ Email: nikarash28@email.com</p>
+<p>📍 Location: Puncak Alam</p>
+<p>🎵 TikTok: 
+<a href="https://www.tiktok.com/@halimunan040" target="_blank">
+@NIKKIES
+</a>
+</p>
+
+</section>
+
+<footer>
+© 2026 Your Name | Personal Resume Website
+</footer>
+
+</body>
+</html>
